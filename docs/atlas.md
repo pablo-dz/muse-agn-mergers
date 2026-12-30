@@ -10,6 +10,8 @@
 
 *De izquierda a derecha, [NGC235A](#ngc235a), [CTS28](#cts28) y [Mrk975](#mrk975). Selecciona una imagen para abrir la ficha del sistema.*
 
+Los mapas se basan en los datos de MUSE que me facilitó **Ezequiel Treister**, investigador principal del [programa ESO 114.27GQ](data-and-dependencies.md#procedencia-de-los-datos).
+
 ## Muestra
 
 En cada ficha puedes abrir los PDF originales, comparar las aperturas nucleares con el mapa de ionización y desplegar los mapas de gas por línea espectral.

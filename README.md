@@ -37,9 +37,13 @@ En Python ajusté el continuo estelar con pPXF y las líneas de emisión del gas
 
 ---
 
-**Instituto de Astrofísica · Diciembre de 2025**
+## Agradecimientos
 
-Guía de Ignacio del Moral Castro y co-guía de Gaspar Galaz. Observaciones del programa 114.27GQ (E. Treister). Muestra seleccionada a partir de Troncoso et al. (2025).
+Agradezco a **Ezequiel Treister**, investigador principal del programa 114.27GQ del Observatorio Europeo Austral (ESO), por solicitar el tiempo de observación con MUSE y facilitarme los datos que analicé en esta práctica.
+
+Realicé esta investigación bajo la guía de Ignacio del Moral Castro y la co-guía de Gaspar Galaz. Seleccioné la muestra a partir del trabajo de Troncoso et al. (2025).
+
+**Instituto de Astrofísica · Diciembre de 2025**
 
 Esta edición reúne las figuras originales y una selección del código con fines exclusivamente académicos. La [formación estelar y la dinámica del bulbo](agn_project/stages/04_scaling_relations.md) se presentan a partir del informe. Los datos originales superan los 100 GB y no están disponibles. El análisis no se volvió a ejecutar para esta edición.
 

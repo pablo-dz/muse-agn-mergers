@@ -2,13 +2,17 @@
 
 [Portada](../README.md) · [Metodología](methodology.md) · [Informe](../report/README.md)
 
+## Procedencia de los datos
+
+**Ezequiel Treister** solicitó el tiempo de observación con MUSE en el Very Large Telescope (VLT) del Observatorio Europeo Austral (ESO) como investigador principal del programa 114.27GQ. Él me proporcionó los cubos de datos que utilicé en esta práctica.
+
+El identificador del programa se conserva tal como aparece en la tesis. [Guía de reconocimiento de ESO](https://www.eso.org/sci/observing/policies/publications.html).
+
 ## Qué representa la muestra
 
 El [capítulo 3](../report/thesis.pdf#page=24) describe las observaciones de 45 galaxias con MUSE en el VLT en modo de campo amplio (*Wide Field Mode*). La reducción se atribuye al procesamiento estándar de MUSE. El cruce con la muestra de Troncoso et al. (2025) del catálogo BAT AGN Spectroscopic Survey (BASS) acota el estudio a 14 sistemas. Los nombres disponibles en un archivo de configuración abarcan un conjunto distinto.
 
 Los cubos originales superan los 100 GB y no están disponibles. Faltan también el catálogo de trabajo, las cabeceras separadas, las matrices intermedias y los ajustes tabulados. Las imágenes y textos incrustados en el cuaderno se quedaron fuera del repositorio. El [atlas](atlas.md) reúne las figuras del informe, las series complementarias y tres [ilustraciones de contexto con sus créditos](atlas.md#ilustraciones-de-contexto).
-
-**Crédito de las observaciones.** Este trabajo se basa en observaciones realizadas en el Observatorio Europeo Austral (ESO) bajo el programa 114.27GQ, dirigido por E. Treister. Se conserva el identificador que figura en la tesis. [Guía de reconocimiento de ESO](https://www.eso.org/sci/observing/policies/publications.html).
 
 ## Archivos que intercambian las etapas
 
