@@ -1,6 +1,6 @@
 # Referencias citadas en los capítulos
 
-Consulta la [bibliografía completa de la tesis](thesis.pdf#page=82) o busca por título y año en la tabla. [Volver a la discusión](README.md).
+Consulta la [bibliografía completa de la tesis](pages/page-082.md) o busca por título y año en la tabla. [Volver a la discusión](README.md).
 
 | Clave | Año | Título |
 | --- | --- | --- |

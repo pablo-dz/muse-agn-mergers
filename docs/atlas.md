@@ -23,7 +23,7 @@ En cada ficha puedes abrir los PDF originales, comparar las aperturas nucleares 
 | Intermedia (C) | [Mrk975](#mrk975) · [NGC1142](#ngc1142) · [CTS28](#cts28) |
 | Coalescencia (D) | [RBS594](#rbs594) · [2MASXJ06054896-2754398](#2masxj06054896-2754398) |
 
-Las fases siguen la [clasificación morfológica de la muestra](../report/thesis.pdf#page=29). Las separaciones proyectadas proceden de las [posiciones nucleares medidas con MUSE](../report/thesis.pdf#page=61).
+Las fases siguen la [clasificación morfológica de la muestra](../report/pages/page-029.md). Las separaciones proyectadas proceden de las [posiciones nucleares medidas con MUSE](../report/pages/page-061.md).
 
 ## Comparaciones de la muestra
 
@@ -582,8 +582,8 @@ Cada sistema tiene ocho filas de líneas espectrales. Las dos entradas de flujo 
 
 Estas ilustraciones ayudan a interpretar las líneas de emisión y el efecto del ángulo de visión. Los 546 PDF del atlas recogen los resultados y los gráficos del análisis.
 
-- **[Espectros de galaxias activas](../figures/spectra.png).** El [montaje de William C. Keel](https://pages.astronomy.ua.edu/keel/agn/spectra.html), de la Universidad de Alabama, compara ocho espectros. En el panel superior derecho se distinguen las líneas anchas de NGC 4151 y las estrechas de NGC 4941. Véanse la [figura 1.1 de la tesis](../report/thesis.pdf#page=16) y las [condiciones de uso de la galería](https://pages.astronomy.ua.edu/keel/agn/).
-- **[Modelo unificado de los núcleos activos](../figures/Emmaalexander_unified_agn.png).** [Emma Alexander](https://emmaalexander.github.io/resources.html), *Magnetic Fields Around Radio Galaxies* (Universidad de Manchester, 2022). La autora adaptó el esquema de Urry y Padovani (1995). Se conserva la captura de la [figura 1.2](../report/thesis.pdf#page=19) sin cambios en esta edición. [Ficha de la imagen](https://commons.wikimedia.org/wiki/File:Emmaalexander_unified_agn.png) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).
+- **[Espectros de galaxias activas](../figures/spectra.png).** El [montaje de William C. Keel](https://pages.astronomy.ua.edu/keel/agn/spectra.html), de la Universidad de Alabama, compara ocho espectros. En el panel superior derecho se distinguen las líneas anchas de NGC 4151 y las estrechas de NGC 4941. Véanse la [figura 1.1 de la tesis](../report/pages/page-016.md) y las [condiciones de uso de la galería](https://pages.astronomy.ua.edu/keel/agn/).
+- **[Modelo unificado de los núcleos activos](../figures/Emmaalexander_unified_agn.png).** [Emma Alexander](https://emmaalexander.github.io/resources.html), *Magnetic Fields Around Radio Galaxies* (Universidad de Manchester, 2022). La autora adaptó el esquema de Urry y Padovani (1995). Se conserva la captura de la [figura 1.2](../report/pages/page-019.md) sin cambios en esta edición. [Ficha de la imagen](https://commons.wikimedia.org/wiki/File:Emmaalexander_unified_agn.png) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).
 - **[Espectros Seyfert de tipo I y II](../figures/seyfert_spectra.png).** La comparación destaca la anchura de Hα y Hβ. Los perfiles coinciden visualmente con los dos ejemplos Seyfert del montaje de Keel. Se desconoce la autoría de esta versión rotulada en nanómetros.
 
 [Volver a la muestra](#muestra) · [Resultados y discusión](../report/README.md)

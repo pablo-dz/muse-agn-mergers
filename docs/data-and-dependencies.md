@@ -10,7 +10,7 @@ El identificador del programa se conserva tal como aparece en la tesis. [Guía d
 
 ## Qué representa la muestra
 
-El [capítulo 3](../report/thesis.pdf#page=24) describe las observaciones de 45 galaxias con MUSE en el VLT en modo de campo amplio (*Wide Field Mode*). La reducción se atribuye al procesamiento estándar de MUSE. El cruce con la muestra de Troncoso et al. (2025) del catálogo BAT AGN Spectroscopic Survey (BASS) acota el estudio a 14 sistemas. Los nombres disponibles en un archivo de configuración abarcan un conjunto distinto.
+El [capítulo 3](../report/pages/page-024.md) describe las observaciones de 45 galaxias con MUSE en el VLT en modo de campo amplio (*Wide Field Mode*). La reducción se atribuye al procesamiento estándar de MUSE. El cruce con la muestra de Troncoso et al. (2025) del catálogo BAT AGN Spectroscopic Survey (BASS) acota el estudio a 14 sistemas. Los nombres disponibles en un archivo de configuración abarcan un conjunto distinto.
 
 Los cubos originales superan los 100 GB y no están disponibles. Faltan también el catálogo de trabajo, las cabeceras separadas, las matrices intermedias y los ajustes tabulados. Las imágenes y textos incrustados en el cuaderno se quedaron fuera del repositorio. El [atlas](atlas.md) reúne las figuras del informe, las series complementarias y tres [ilustraciones de contexto con sus créditos](atlas.md#ilustraciones-de-contexto).
 
@@ -44,7 +44,7 @@ No se observó un cambio de directorio en las celdas. `agn_project/` es la refer
 | Uso | Evidencia en el código |
 | --- | --- |
 | Matrices, tablas y configuración | NumPy, pandas y PyYAML (`yaml`) |
-| FITS, coordenadas, unidades y distancias | Astropy, incluido `Planck18 as cosmo`. La cosmología descrita en el [capítulo 2](../report/thesis.pdf#page=23) se mantiene en su fuente. |
+| FITS, coordenadas, unidades y distancias | Astropy, incluido `Planck18 as cosmo`. La cosmología descrita en el [capítulo 2](../report/pages/page-023.md) se mantiene en su fuente. |
 | Selección espacial y teselación | SciPy (`signal`, `ndimage`) y VorBin (`voronoi_2d_binning`) |
 | Continuo y emisión | `ppxf`, `ppxf_util`, `sps_util` y lmfit |
 | Figuras | Matplotlib, `mpl_toolkits` y SciencePlots con los estilos `science` e `ieee` |

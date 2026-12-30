@@ -2,7 +2,7 @@
 
 **Pablo Díaz** · Práctica de Licenciatura en Astronomía · Pontificia Universidad Católica de Chile · 2025
 
-**[Tesis en PDF](report/thesis.pdf)** · [Atlas](docs/atlas.md) · [Discusión](report/README.md) · [Método y código](agn_project/README.md)
+**[Tesis en PDF](report/thesis.pdf)** · [Leer por páginas](report/pages/README.md) · [Atlas](docs/atlas.md) · [Discusión](report/README.md) · [Método y código](agn_project/README.md)
 
 **¿Cuándo coinciden la actividad de dos núcleos galácticos y un brote de formación estelar?** Estudié 14 sistemas Seyfert cercanos ($z < 0.1$) en distintas etapas de fusión con el espectrógrafo MUSE del Very Large Telescope. Identifiqué [cinco candidatos a sistemas con dos núcleos galácticos activos (AGN)](report/README.md#cinco-candidatos-a-agn-duales). Solo dos de ellos presentan también un brote de formación estelar.
 
@@ -25,7 +25,7 @@ Los [cuatro sistemas con brotes](report/README.md#formación-estelar-y-separaci�
   <a href="figures/ppxf/NGC235A_stellar_map.pdf"><img src="docs/previews/ppxf_NGC235A_stellar_map.png" width="81%" alt="NGC235A. Velocidad y dispersión estelar arriba, metalicidad y edad abajo. Las cruces indican ambos núcleos."></a>
 </p>
 
-En el panel superior izquierdo, las estrellas del núcleo sur se apartan del patrón de rotación del disco centrado en el norte. El panel inferior derecho muestra el contraste entre las poblaciones estelares. El [informe](report/thesis.pdf#page=62) estima edades de unos 3 mil millones de años en el norte y 10 mil millones en el sur.
+En el panel superior izquierdo, las estrellas del núcleo sur se apartan del patrón de rotación del disco centrado en el norte. El panel inferior derecho muestra el contraste entre las poblaciones estelares. El [informe](report/pages/page-062.md) estima edades de unos 3 mil millones de años en el norte y 10 mil millones en el sur.
 
 [Explorar NGC235A](docs/atlas.md#ngc235a) · [Interpretar el movimiento del gas y las estrellas](report/README.md#el-gas-y-las-estrellas-de-ngc235a)
 
@@ -45,6 +45,10 @@ Realicé esta investigación bajo la guía de Ignacio del Moral Castro y la co-g
 
 **Instituto de Astrofísica · Diciembre de 2025**
 
+## Edición para GitHub
+
+Con la ayuda de **Codex de OpenAI**, reorganicé el código de mi práctica, preparé el atlas de figuras y adapté la documentación para facilitar la lectura de la tesis en GitHub. El análisis científico, los resultados y las conclusiones proceden de mi trabajo original.
+
 Esta edición reúne las figuras originales y una selección del código con fines exclusivamente académicos. La [formación estelar y la dinámica del bulbo](agn_project/stages/04_scaling_relations.md) se presentan a partir del informe. Los datos originales superan los 100 GB y no están disponibles. El análisis no se volvió a ejecutar para esta edición.
 
-[Datos y créditos](docs/data-and-dependencies.md) · [Referencias](report/references.md) · [Conclusiones](report/thesis.pdf#page=78)
+[Datos y créditos](docs/data-and-dependencies.md) · [Referencias](report/references.md) · [Conclusiones](report/pages/page-078.md)

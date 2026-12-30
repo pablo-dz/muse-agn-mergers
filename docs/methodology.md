@@ -1,6 +1,6 @@
 # Guía de lectura del análisis
 
-[Portada](../README.md) · [Capítulo de metodología](../report/thesis.pdf#page=30) · [Figuras y código](traceability.md) · [Datos y créditos](data-and-dependencies.md) · [Índice de código](../agn_project/README.md)
+[Portada](../README.md) · [Capítulo de metodología](../report/pages/page-030.md) · [Figuras y código](traceability.md) · [Datos y créditos](data-and-dependencies.md) · [Índice de código](../agn_project/README.md)
 
 Un cubo del instrumento Multi Unit Spectroscopic Explorer (MUSE) contiene dos ejes de posición y uno de longitud de onda. Cada elemento espacial, o *spaxel*, aporta un espectro. Para medir señales débiles se agrupan spaxels vecinos en un *bin*. La práctica usa agrupaciones para el continuo estelar y para las líneas de emisión. La correspondencia entre cada espectro y su posición permite volver del ajuste a un mapa.
 
@@ -14,12 +14,12 @@ El espectro observado combina la luz de las estrellas y las líneas de emisión 
   <a href="../figures/stellar_cont.pdf"><img src="previews/stellar_cont.png" width="73%" alt="Espectros de dos regiones de NGC1142 con los modelos de continuo estelar en rojo y amarillo."></a>
 </p>
 
-[Figura original](../figures/stellar_cont.pdf) · [Pie y sección del informe](../report/thesis.pdf#page=35) · [Código de la figura](../agn_project/stages/06_figures.py#L4-L39)
+[Figura original](../figures/stellar_cont.pdf) · [Pie y sección del informe](../report/pages/page-035.md) · [Código de la figura](../agn_project/stages/06_figures.py#L4-L39)
 
 <details>
 <summary>Seguir el ajuste desde el cubo de MUSE hasta la figura</summary>
 
-1. **Localizar el objeto.** La [tabla de la muestra](../report/thesis.pdf#page=29) identifica NGC1142 como Sy2. La [celda 18](../agn_project/stages/01_preparation.py#L820) lee `df_matched.csv` y el [índice de cubos](../agn_project/config_cubes.yaml). La [23](../agn_project/stages/01_preparation.py#L997) llama explícitamente a `loading_parameters_cube` para NGC1142 con objetivos 35 y 15. La salida almacenada menciona `../../cubes/NGC1142.fits`.
+1. **Localizar el objeto.** La [tabla de la muestra](../report/pages/page-029.md) identifica NGC1142 como Sy2. La [celda 18](../agn_project/stages/01_preparation.py#L820) lee `df_matched.csv` y el [índice de cubos](../agn_project/config_cubes.yaml). La [23](../agn_project/stages/01_preparation.py#L997) llama explícitamente a `loading_parameters_cube` para NGC1142 con objetivos 35 y 15. La salida almacenada menciona `../../cubes/NGC1142.fits`.
 2. **Conservar la geometría.** La [celda 20](../agn_project/stages/01_preparation.py#L828) aplica la selección espacial, exige ruido finito y positivo en las dos ventanas y agrupa el continuo con teselación de Voronoi. Guarda los espectros, la varianza, las longitudes de onda, la máscara y los identificadores de bin. El parámetro `target_sn_line` figura en la firma. Aquí solo se ve la escritura de `bin_num_cont.npy`.
 3. **Buscar el modelo.** NGC1142 abre la lista de ocho objetos de la [celda 57](../agn_project/stages/02_continuum.py#L522). Allí se configuran las plantillas E-MILES y se llama a [`ppxf_single_bin`](../agn_project/stages/01_preparation.py#L345). El código prevé guardar `cont_fit.npy`, `weights.npy` y `ppxf_fit.csv`. Las coincidencias de nombres documentan el intercambio previsto de archivos. El registro del bucle no permite certificar que terminara.
 4. **Leer las curvas.** La [celda 122](../agn_project/stages/06_figures.py#L5) fija el directorio de NGC1142 y selecciona las columnas de `spectra` con `mask_sn`. En la 123, `cont_example(j)` toma la mediana por longitud de onda de las columnas asignadas al bin y calcula la edad en miles de millones de años como $10^{\mathrm{log\_age}}/10^9$. Observación y modelo se dividen por la misma mediana del espectro observado.
@@ -31,13 +31,13 @@ El espectro observado combina la luz de las estrellas y las líneas de emisión 
 
 La [primera etapa](../agn_project/stages/01_preparation.py) reúne importaciones, estilos de Matplotlib, definiciones que leen variables globales y preparación del catálogo. El [fragmento de IPython](snippets.md) conserva la consulta de versión. El lector FITS y parte de la implementación de pPXF se describen en [dependencias](data-and-dependencies.md#procedencia-del-código).
 
-La [selección de spaxels](../agn_project/stages/01_preparation.py#L260) filtra la relación señal a ruido, identifica regiones conectadas y conserva la mayor, incorporando las posiciones de ambos núcleos. La ventana de continuo es 5100–6000 Å, desplazada según el corrimiento al rojo. El [capítulo 4](../report/thesis.pdf#page=30) describe 4800–7500 Å para el recorte óptico. La celda 23 conserva `lam_range = (4500, 7500)`. Las llamadas comentadas siguen visibles.
+La [selección de spaxels](../agn_project/stages/01_preparation.py#L260) filtra la relación señal a ruido, identifica regiones conectadas y conserva la mayor, incorporando las posiciones de ambos núcleos. La ventana de continuo es 5100–6000 Å, desplazada según el corrimiento al rojo. El [capítulo 4](../report/pages/page-030.md) describe 4800–7500 Å para el recorte óptico. La celda 23 conserva `lam_range = (4500, 7500)`. Las llamadas comentadas siguen visibles.
 
 Las celdas 7 y 20 definen `build_blr_masks`. Se conservan ambas versiones. Las máscaras de región de líneas anchas (BLR) distinguen las marcas 1 y −1 de cada núcleo. La condición del código asigna 1″ si la separación supera 2 kpc y 0.8″ en otro caso. La celda 20 también modifica `df` y vuelve a escribir el catálogo.
 
 ## 2. Estrellas y sustracción del continuo
 
-[Etapa 02](../agn_project/stages/02_continuum.py) · [Sección de ajuste estelar](../report/thesis.pdf#page=31)
+[Etapa 02](../agn_project/stages/02_continuum.py) · [Sección de ajuste estelar](../report/pages/page-031.md)
 
 El ajuste mediante *Penalized Pixel-Fitting* (pPXF) usa el espectro mediano del bin, su ruido y las plantillas. Se registran velocidad, dispersión, edad, metalicidad, pesos y mejor ajuste. La forma de los pesos depende de `reg_dim` en la sesión. Los espectros con BLR requieren máscaras particulares y el informe advierte que las estimaciones de edad y metalicidad en esos núcleos son menos fiables.
 
@@ -63,7 +63,7 @@ Las celdas 83–84 llaman a [`construct_bin_maps`](../agn_project/stages/01_prep
 
 **Ionización.** El diagrama de Baldwin, Phillips y Terlevich (BPT) compara los logaritmos de [O III] λ5007/Hβ y [N II] λ6583/Hα. La [celda 12](../agn_project/scripts/bpt.py#L41) agrupa la componente `core`, propaga errores y clasifica las razones. Contiene dos definiciones consecutivas de `_plot_bpt_on_ax`. La segunda incorpora barras de error. En la [86](../agn_project/stages/03_gas.py#L442), cada clase se dibuja sobre el mismo eje. [`plot_bpt_map`](../agn_project/stages/01_preparation.py#L770) depende de `ax`, `ny`, `nx`, `mask_sn` e `idx_good_spaxels` de la sesión. Las celdas 83, 84 y 86 continúan con el siguiente objeto si falta un archivo.
 
-En el [diagrama de CTS28](../figures/bpt/CTS28_nuclei_bpt.pdf), los núcleos se sitúan cerca de la curva de Kewley, en la franja de ±0,1 dex que el estudio describe como compuesta. El [capítulo 5](../report/thesis.pdf#page=56) incluye a CTS28 entre los candidatos a AGN duales por la emisión compatible con actividad nuclear en ambas aperturas y señala la incertidumbre de esa interpretación.
+En el [diagrama de CTS28](../figures/bpt/CTS28_nuclei_bpt.pdf), los núcleos se sitúan cerca de la curva de Kewley, en la franja de ±0,1 dex que el estudio describe como compuesta. El [capítulo 5](../report/pages/page-056.md) incluye a CTS28 entre los candidatos a AGN duales por la emisión compatible con actividad nuclear en ambas aperturas y señala la incertidumbre de esa interpretación.
 
 ## 4. Formación estelar y dinámica del bulbo
 
